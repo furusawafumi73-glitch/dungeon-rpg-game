@@ -134,6 +134,1603 @@
       margin-bottom: 20px;
     }
 
+    .battle-section {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .battle-card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 25px;
+      border-radius: 15px;
+      border: 2px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .enemy-card {
+      cursor: pointer;
+      transition: all 0.2s;
+      user-select: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .enemy-card:active {
+      transform: scale(0.98);
+    }
+
+    .card-title {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .enemy-image-container {
+      width: 200px;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 15px;
+      background: rgba(0, 0, 0, 0.2);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .enemy-image {
+      max-width: 100%;
+      max-height: 100%;
+      image-rendering: pixelated;
+      object-fit: contain;
+    }
+
+    .health-bar {
+      width: 100%;
+      height: 30px;
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 10px;
+      border: 2px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .health-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #10b981, #34d399);
+      transition: width 0.3s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 600;
+      color: white;
+      width: 100%;
+    }
+
+    .hp-text {
+      font-size: 12px;
+      color: var(--text-secondary);
+      text-align: center;
+    }
+
+    .battle-buttons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .battle-btn {
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.3s;
+    }
+
+    .battle-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(59, 130, 246, 0.3);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .info-card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 15px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      text-align: center;
+    }
+
+    .info-label {
+      font-size: 11px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .info-value {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--gold-color);
+    }
+
+    .party-section {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 15px;
+      border-radius: 15px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      color: var(--gold-color);
+    }
+
+    .party-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+      gap: 10px;
+    }
+
+    .party-member {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 10px;
+      border-radius: 10px;
+      text-align: center;
+      border: 2px solid rgba(255, 255, 255, 0.1);
+      transition: all 0.3s;
+      cursor: pointer;
+    }
+
+    .party-member:hover {
+      border-color: var(--gem-color);
+      background: rgba(6, 182, 212, 0.15);
+    }
+
+    .party-img {
+      width: 80px;
+      height: 80px;
+      object-fit: contain;
+      margin: 0 auto 8px;
+      display: block;
+      image-rendering: pixelated;
+    }
+
+    .member-name {
+      font-size: 11px;
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+
+    .member-level {
+      font-size: 10px;
+      color: var(--text-secondary);
+      margin-bottom: 3px;
+    }
+
+    .member-effect {
+      font-size: 9px;
+      color: var(--gem-color);
+    }
+
+    .enhance-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .enhance-card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 15px;
+      border-radius: 15px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      text-align: center;
+    }
+
+    .enhance-label {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .enhance-value {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--gold-color);
+      margin-bottom: 5px;
+    }
+
+    .enhance-cost {
+      font-size: 10px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    .enhance-btn {
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 12px;
+      transition: all 0.3s;
+    }
+
+    .enhance-btn:hover {
+      transform: scale(1.05);
+    }
+
+    .gacha-section {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 20px;
+      border-radius: 15px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .gacha-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 15px;
+      color: var(--gold-color);
+    }
+
+    .gacha-buttons {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .gacha-btn {
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 13px;
+      transition: all 0.3s;
+    }
+
+    .gacha-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(59, 130, 246, 0.3);
+    }
+
+    .gacha-cost {
+      font-size: 10px;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal.active {
+      display: flex;
+    }
+
+    .modal-content {
+      background: var(--glass-bg);
+      border-radius: 15px;
+      padding: 30px;
+      max-width: 600px;
+      width: 90%;
+      max-height: 85vh;
+      overflow-y: auto;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: rgba(255, 255, 255, 0.1);
+      border: none;
+      color: white;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 24px;
+      transition: 0.3s;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .modal-title {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+      padding-bottom: 10px;
+    }
+
+    .modal-item {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .modal-item:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--gem-color);
+    }
+
+    .modal-item.equipped {
+      border-color: var(--gold-color);
+      background: rgba(251, 191, 36, 0.1);
+    }
+
+    .rarity-common { color: #a0aec0; }
+    .rarity-rare { color: #3b82f6; }
+    .rarity-sr { color: #f59e0b; }
+    .rarity-legend { color: #ec4899; }
+
+    .gacha-popup {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.8);
+      z-index: 3000;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .gacha-popup.active {
+      display: flex;
+    }
+
+    .gacha-result {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(30, 27, 75, 0.95));
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 500px;
+      width: 90%;
+      text-align: center;
+      border: 2px solid var(--gold-color);
+      position: relative;
+      animation: popupAppear 0.5s ease;
+    }
+
+    @keyframes popupAppear {
+      from {
+        opacity: 0;
+        transform: scale(0.8);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .gacha-result-title {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      background: linear-gradient(135deg, var(--gold-color), var(--gem-color));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .gacha-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 15px;
+      margin-bottom: 30px;
+      max-height: 400px;
+      overflow-y: auto;
+    }
+
+    .gacha-item {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 15px;
+      border-radius: 12px;
+      border: 2px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .gacha-item-rarity {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    .gacha-item-name {
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .gacha-item-type {
+      font-size: 10px;
+      color: var(--text-secondary);
+    }
+
+    .gacha-item-effect {
+      font-size: 9px;
+      color: var(--gem-color);
+      margin-top: 4px;
+    }
+
+    .gacha-hero-card {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 20px;
+      border-radius: 12px;
+      border: 2px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .gacha-hero-img {
+      width: 120px;
+      height: 120px;
+      object-fit: contain;
+      margin: 0 auto 15px;
+      display: block;
+      image-rendering: pixelated;
+    }
+
+    .gacha-hero-name {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--gold-color);
+    }
+
+    .gacha-hero-effect {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    .gacha-hero-rarity {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .gacha-hero-bonus {
+      font-size: 11px;
+      color: var(--gem-color);
+    }
+
+    .gacha-close-btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.3s;
+    }
+
+    .gacha-close-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(59, 130, 246, 0.3);
+    }
+
+    #videoContainer {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.95);
+      z-index: 2999;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #videoContainer.show {
+      display: flex;
+    }
+
+    #gachaVideo {
+      max-width: 85%;
+      max-height: 85%;
+      object-fit: contain;
+      border-radius: 15px;
+    }
+
+    #adModal .modal-content {
+      max-width: 500px;
+    }
+
+    .ad-display {
+      text-align: center;
+      margin-bottom: 20px;
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.2);
+      border-radius: 10px;
+    }
+
+    .ad-display-mobile {
+      display: none;
+      width: 100%;
+      max-width: 320px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+
+    .ad-display-pc {
+      display: none;
+      width: 100%;
+      max-width: 728px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+
+    @media (max-width: 768px) {
+      .ad-display-mobile {
+        display: block;
+      }
+      .ad-display-pc {
+        display: none;
+      }
+    }
+
+    @media (min-width: 769px) {
+      .ad-display-mobile {
+        display: none;
+      }
+      .ad-display-pc {
+        display: block;
+      }
+    }
+
+    .banner-ad {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: rgba(15, 23, 42, 0.95);
+      padding: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      z-index: 1000;
+    }
+
+    .ad-mobile { display: none; width: 100%; max-width: 320px; }
+    .ad-pc { display: none; width: 100%; max-width: 728px; }
+
+    @media (max-width: 768px) {
+      .ad-mobile { display: block; }
+      body { padding-bottom: 80px; }
+      h1 { font-size: 28px; }
+      .tab-btn { min-width: 75px; font-size: 12px; }
+    }
+
+    @media (min-width: 769px) {
+      .ad-pc { display: block; }
+      body { padding-bottom: 110px; }
+    }
+
+    .ad-countdown {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin: 15px 0;
+      font-weight: 600;
+    }
+
+    .ad-countdown-number {
+      font-size: 24px;
+      color: var(--gold-color);
+      font-weight: 900;
+    }
+
+    .equipped-indicator {
+      display: inline-block;
+      background: var(--gold-color);
+      color: var(--bg-primary);
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 10px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>⚔️ ダンジョン討伐RPG</h1>
+      <div class="stats-header">
+        <div class="stat-box">💰 Gold: <strong id="goldDisplay">0</strong></div>
+        <div class="stat-box">💎 Gems: <strong id="gemsDisplay">0</strong></div>
+        <div class="stat-box">🏆 Stage: <strong id="stageDisplay">1</strong>F</div>
+        <div class="stat-box">📈 Level: <strong id="levelDisplay">1</strong></div>
+        <div class="stat-box">✨ Prestige: <strong id="prestigeDisplay">0</strong></div>
+      </div>
+    </header>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="switchTab(0)">⚔️ バトル</button>
+      <button class="tab-btn" onclick="switchTab(1)">⚙️ 強化</button>
+      <button class="tab-btn" onclick="switchTab(2)">🎰 ガチャ</button>
+      <button class="tab-btn" onclick="switchTab(3)">🏭 施設</button>
+      <button class="tab-btn" onclick="switchTab(4)">📊 統計</button>
+    </div>
+
+    <!-- バトルタブ -->
+    <div class="tab-content active">
+      <div class="battle-section">
+        <div class="battle-card enemy-card" onclick="attackEnemy()">
+          <div class="card-title">敵</div>
+          <div class="enemy-image-container">
+            <img id="enemyImage" class="enemy-image" src="" alt="敵" onerror="this.src='images/m1.png'">
+          </div>
+          <div class="card-title" id="enemyName">敵 Lv1</div>
+          <div class="health-bar">
+            <div class="health-fill" id="enemyHealthBar" style="width: 100%;">
+              <span id="enemyHpText">100/100</span>
+            </div>
+          </div>
+          <div class="hp-text">タップで攻撃</div>
+        </div>
+      </div>
+
+      <div class="battle-buttons">
+        <button class="battle-btn" onclick="attackEnemy()">🗡️ 通常攻撃</button>
+        <button class="battle-btn" onclick="useSkill()">✨ スキル</button>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="info-label">攻撃力</div>
+          <div class="info-value" id="playerAtkDisplay">1.0x</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">武器ボーナス</div>
+          <div class="info-value" id="weaponBonusDisplay">0%</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">仲間ボーナス</div>
+          <div class="info-value" id="heroBonusDisplay">0%</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">施設ボーナス</div>
+          <div class="info-value" id="facilityBonusDisplay">0%</div>
+        </div>
+      </div>
+
+      <div class="party-section">
+        <div class="section-title">🎭 ガチャヒーロー</div>
+        <div class="party-grid" id="partyDisplay"></div>
+      </div>
+    </div>
+
+    <!-- 強化タブ -->
+    <div class="tab-content">
+      <h2 style="margin-bottom: 15px;">基本ステータス強化</h2>
+      <div class="enhance-grid">
+        <div class="enhance-card">
+          <div class="enhance-label">攻撃力</div>
+          <div class="enhance-value" id="atkLvDisplay">1</div>
+          <div class="enhance-cost">Cost: <span id="atkCostDisplay">100</span>G</div>
+          <button class="enhance-btn" onclick="upgradeAttack()">強化</button>
+        </div>
+        <div class="enhance-card">
+          <div class="enhance-label">クリティカル</div>
+          <div class="enhance-value" id="critLvDisplay">0%</div>
+          <div class="enhance-cost">Cost: <span id="critCostDisplay">120</span>G</div>
+          <button class="enhance-btn" onclick="upgradeCrit()">強化</button>
+        </div>
+        <div class="enhance-card">
+          <div class="enhance-label">施設ボーナス</div>
+          <div class="enhance-value" id="facilityLvDisplay">0%</div>
+          <div class="enhance-cost">Cost: <span id="facilityCostDisplay">150</span>G</div>
+          <button class="enhance-btn" onclick="upgradeFacility()">強化</button>
+        </div>
+      </div>
+
+      <h2 style="margin-bottom: 15px; margin-top: 30px;">武器装備</h2>
+      <button class="battle-btn" style="width: 100%; margin-bottom: 15px;" onclick="openMenu('weapon')">⚔️ 武器装備 (装備中: <span id="equippedWeaponDisplay">なし</span>)</button>
+
+      <h2 style="margin-bottom: 15px; margin-top: 30px;">転生</h2>
+      <div class="panel">
+        <button class="battle-btn" style="width: 100%; padding: 15px; font-size: 16px;" onclick="prestige()">✨ 転生する</button>
+        <div style="font-size: 12px; color: var(--text-secondary); margin-top: 10px; text-align: center;">
+          獲得報酬: <strong style="color: var(--gold-color);">最大 <span id="prestigeRewardDisplay">0</span>個の武器</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- ガチャタブ -->
+    <div class="tab-content">
+      <div class="gacha-section">
+        <div class="gacha-title">🎁 武器ガチャ</div>
+        <div style="font-size: 12px; color: var(--text-secondary); margin-bottom: 15px;">
+          コモン: 60% | レア: 25% | スーパーレア: 12% | レジェンド: 3%
+        </div>
+        <div class="gacha-buttons">
+          <button class="gacha-btn" onclick="gachaWeapon(1)">1回<br><span class="gacha-cost">10💎</span></button>
+          <button class="gacha-btn" onclick="gachaWeapon(3)">3回<br><span class="gacha-cost">28💎</span></button>
+          <button class="gacha-btn" onclick="gachaWeapon(10)">10回<br><span class="gacha-cost">90💎</span></button>
+        </div>
+      </div>
+
+      <div class="gacha-section">
+        <div class="gacha-title">⭐ 仲間ガチャ</div>
+        <div style="font-size: 12px; color: var(--text-secondary); margin-bottom: 15px;">
+          レア: 70% | スーパーレア: 25% | レジェンド: 5%
+        </div>
+        <div class="gacha-buttons">
+          <button class="gacha-btn" onclick="gachaHero(1)">1回<br><span class="gacha-cost">15💎</span></button>
+          <button class="gacha-btn" onclick="gachaHero(3)">3回<br><span class="gacha-cost">40💎</span></button>
+          <button class="gacha-btn" onclick="gachaHero(10)">10回<br><span class="gacha-cost">130💎</span></button>
+        </div>
+      </div>
+
+      <div class="panel" style="text-align: center;">
+        <button class="battle-btn" style="width: 100%;" onclick="openAdModal()">📺 広告を見る (+5💎)</button>
+      </div>
+
+      <div class="party-section">
+        <div class="section-title">⭐ ガチャで獲得したヒーロー</div>
+        <div class="party-grid" id="gachaHeroDisplay"></div>
+      </div>
+    </div>
+
+    <!-- 施設タブ -->
+    <div class="tab-content">
+      <h2 style="margin-bottom: 15px;">🏭 施設管理</h2>
+      <div class="enhance-grid">
+        <div class="enhance-card">
+          <div class="enhance-label">鍛冶場</div>
+          <div class="enhance-value" id="smithyLvDisplay">1</div>
+          <div class="enhance-cost">攻撃力 +<span id="smithyBonusDisplay">0</span>%</div>
+          <div class="enhance-cost">Cost: <span id="smithyCostDisplay">300</span>G</div>
+          <button class="enhance-btn" onclick="upgradeSmith()">アップグレード</button>
+        </div>
+        <div class="enhance-card">
+          <div class="enhance-label">図書館</div>
+          <div class="enhance-value" id="libraryLvDisplay">1</div>
+          <div class="enhance-cost">クリ率 +<span id="libraryBonusDisplay">0</span>%</div>
+          <div class="enhance-cost">Cost: <span id="libraryCostDisplay">400</span>G</div>
+          <button class="enhance-btn" onclick="upgradeLibrary()">アップグレード</button>
+        </div>
+        <div class="enhance-card">
+          <div class="enhance-label">訓練所</div>
+          <div class="enhance-value" id="trainingLvDisplay">1</div>
+          <div class="enhance-cost">クール -<span id="trainingBonusDisplay">0</span>%</div>
+          <div class="enhance-cost">Cost: <span id="trainingCostDisplay">320</span>G</div>
+          <button class="enhance-btn" onclick="upgradeTraining()">アップグレード</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 統計タブ -->
+    <div class="tab-content">
+      <h2 style="margin-bottom: 15px;">📊 統計情報</h2>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="info-label">倒した敵</div>
+          <div class="info-value" id="totalKillsDisplay">0</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">与えたダメージ</div>
+          <div class="info-value" id="totalDamageDisplay">0</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">クリティカル数</div>
+          <div class="info-value" id="totalCritDisplay">0</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">獲得ゴールド</div>
+          <div class="info-value" id="totalGoldDisplay">0</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">最大ステージ</div>
+          <div class="info-value" id="maxStageDisplay">1</div>
+        </div>
+        <div class="info-card">
+          <div class="info-label">ヒーロー数</div>
+          <div class="info-value" id="heroCountDisplay">0</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ガチャポップアップ -->
+  <div class="gacha-popup" id="gachaPopup">
+    <div class="gacha-result">
+      <div class="gacha-result-title" id="gachaPopupTitle">ガチャ結果</div>
+      <div id="gachaPopupContent"></div>
+      <button class="gacha-close-btn" onclick="closeGachaPopup()">閉じる</button>
+    </div>
+  </div>
+
+  <!-- 広告モーダル -->
+  <div class="modal" id="adModal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeAdModal()">✕</button>
+      <div class="modal-title">広告を見て報酬をGET!</div>
+      
+      <div class="ad-display">
+        <div class="ad-display-mobile">
+          <script src="https://adm.shinobi.jp/s/238e85d72e7749383cf9c35b230c7584"></script>
+        </div>
+        <div class="ad-display-pc">
+          <script src="https://adm.shinobi.jp/s/264d330811e8cbfd41d7281d4c408fbf"></script>
+        </div>
+      </div>
+
+      <div class="ad-countdown">
+        広告をクリックして、戻ってくるまで待機してください<br>
+        <span class="ad-countdown-number" id="adCountdownNumber">3</span>秒後に報酬を受け取ります
+      </div>
+
+      <button class="gacha-close-btn" style="width: 100%;" id="claimAdBtn" onclick="claimAdReward()" disabled>✨ 報酬を受け取る</button>
+    </div>
+  </div>
+
+  <!-- 動画演出 -->
+  <div id="videoContainer">
+    <video id="gachaVideo" muted playsinline preload="auto"></video>
+  </div>
+
+  <!-- メニューモーダル -->
+  <div class="modal" id="menuModal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeMenu()">✕</button>
+      <div class="modal-title" id="menuTitle">メニュー</div>
+      <div id="menuBody"></div>
+    </div>
+  </div>
+
+  <!-- 広告バナー -->
+  <div class="banner-ad">
+    <div class="ad-mobile">
+      <script src="https://adm.shinobi.jp/s/238e85d72e7749383cf9c35b230c7584"></script>
+    </div>
+    <div class="ad-pc">
+      <script src="https://adm.shinobi.jp/s/264d330811e8cbfd41d7281d4c408fbf"></script>
+    </div>
+  </div>
+
+  <script>
+    const ENEMY_IMAGES = [
+      'images/m1.png', 'images/m2.png', 'images/m3.png', 'images/m6.png', 'images/m7.png', 'images/m8.png', 'images/m9.png',
+      'images/m10.png', 'images/m11.png', 'images/m12.png', 'images/m13.png', 'images/m14.png', 'images/m15.png', 'images/m16.png',
+      'images/m17.png', 'images/m18_.png', 'images/m19.png', 'images/m20.png', 'images/m22.png', 'images/m23.png', 'images/m24.png',
+      'images/m25.png', 'images/m26.png', 'images/m28.png', 'images/m29_2.png', 'images/m30.png', 'images/m31.png', 'images/m32.png',
+      'images/m33.png', 'images/m34_.png', 'images/m35.png', 'images/m36.png', 'images/m37.png', 'images/m38_2.png', 'images/m39.png',
+      'images/m40.png', 'images/m49.png', 'images/m50.png', 'images/m51.png', 'images/m52.png', 'images/m53.png', 'images/m54.png',
+      'images/m55.png', 'images/m56.png', 'images/m57.png', 'images/m58.png', 'images/m59.png', 'images/m60.png', 'images/m61.png',
+      'images/m62.png', 'images/m63.png', 'images/m64.png', 'images/m65.png', 'images/m66.png', 'images/m68.png', 'images/m69b.png',
+      'images/m70.png', 'images/m71.png', 'images/m72.png', 'images/m74.png', 'images/m75.png', 'images/m78.png', 'images/m79.png',
+      'images/m80_8.png', 'images/m81_5.png', 'images/m82.png', 'images/m83.png', 'images/m84.png', 'images/m85.png', 'images/m86.png',
+      'images/m87.png', 'images/m91.png'
+    ];
+
+    const game = {
+      gold: 100,
+      gems: 50,
+      level: 1,
+      stage: 1,
+      maxStage: 1,
+      atkLevel: 1,
+      critLevel: 0,
+      facilityLevel: 0,
+      smithyLevel: 1,
+      libraryLevel: 1,
+      trainingLevel: 1,
+      prestigeLevel: 0,
+      skillCooldown: 0,
+      heroAttackInterval: null,
+      gachaHeroes: {},
+      weapons: [],
+      equippedWeaponId: null,
+      stats: {
+        totalKills: 0,
+        totalDamage: 0,
+        totalCrit: 0,
+        totalGold: 0
+      }
+    };
+
+    const HERO_IMAGES = {
+      'h_maoh': 'images/character_monster_mao_02.png',
+      'h_gold': 'images/character_hero_gold.png',
+      'h_black': 'images/character_hero_black.png',
+      'h_blue_man': 'images/character_hero_blue_man.png',
+      'h_blue_woman': 'images/character_hero_blue_woman.png',
+      'h_green': 'images/character_hero_green.png',
+      'h_pink': 'images/character_hero_pink.png',
+      'h_red': 'images/character_hero_red.png',
+      'h_silver': 'images/character_hero_silver.png',
+      'h_white': 'images/character_hero_white.png',
+      'h_yellow_man': 'images/character_hero_yellow_man.png',
+      'h_hime': 'images/character_hime_01_white_silver.png',
+      'h_mahotsukai': 'images/character_mahotsukai_01_purple.png',
+      'h_shinigami': 'images/character_monster_shinigami_02.png',
+      'h_oji': 'images/character_oji_03_green_gold.png',
+      'h_warrior': 'images/character_senshi_red.png'
+    };
+
+    const HEROES = [
+      { id: 'h_maoh', name: '魔王', rarity: 'legend', atkBonus: 5.0, effect: '敵の攻撃力低下' },
+      { id: 'h_warrior', name: '戦士', rarity: 'sr', atkBonus: 2.5, effect: 'ダメージ +50%' },
+      { id: 'h_hime', name: '姫', rarity: 'sr', atkBonus: 1.8, effect: 'クリ率 +5%' },
+      { id: 'h_mahotsukai', name: '魔法使い', rarity: 'rare', atkBonus: 1.2, effect: 'スキルクール短縮' },
+      { id: 'h_shinigami', name: '死神', rarity: 'sr', atkBonus: 3.0, effect: '特殊攻撃強化' },
+      { id: 'h_oji', name: '王子', rarity: 'rare', atkBonus: 0.8, effect: '獲得G +5%' },
+      { id: 'h_gold', name: 'ゴールド', rarity: 'rare', atkBonus: 1.5, effect: '敵HP減少' }
+    ];
+
+    const RARITIES = {
+      common: { name: 'コモン', symbol: '⚪', rate: 0.60, baseBonus: 0.15 },
+      rare: { name: 'レア', symbol: '🔵', rate: 0.25, baseBonus: 0.50 },
+      sr: { name: 'スーパーレア', symbol: '🟠', rate: 0.12, baseBonus: 2.00 },
+      legend: { name: 'レジェンド', symbol: '🌟', rate: 0.03, baseBonus: 8.00 }
+    };
+
+    const WEAPON_TYPES = [
+      { id: 'w1', name: '木の剣', emoji: '🗡️', rarity: 'common', effect: '基本攻撃', power: 1.0 },
+      { id: 'w2', name: '石の斧', emoji: '🪨', rarity: 'common', effect: '確率で2倍ダメージ', power: 1.1 },
+      { id: 'w3', name: '鋼の剣', emoji: '⚔️', rarity: 'rare', effect: 'HP吸収 +5%', power: 1.3 },
+      { id: 'w4', name: '銀の弓', emoji: '🏹', rarity: 'rare', effect: '敵防御 -10%', power: 1.4 },
+      { id: 'w5', name: '炎の剣', emoji: '🔥', rarity: 'sr', effect: '連続ダメージ', power: 1.8 },
+      { id: 'w6', name: '聖なる杖', emoji: '✨', rarity: 'sr', effect: 'クリ率 +20%', power: 1.7 },
+      { id: 'w7', name: 'エクスカリバー', emoji: '⚜️', rarity: 'legend', effect: '必殺技発動', power: 2.5 },
+      { id: 'w8', name: '神秘の秘宝', emoji: '💎', rarity: 'legend', effect: 'すべての効果', power: 3.0 }
+    ];
+
+    let currentEnemy = null;
+    let adCountdownInterval = null;
+
+    function spawnEnemy() {
+      const randomImage = ENEMY_IMAGES[Math.floor(Math.random() * ENEMY_IMAGES.length)];
+      const baseHp = 50 + game.stage * 20;
+      currentEnemy = {
+        image: randomImage,
+        name: `敵 Lv${game.stage}`,
+        maxHp: baseHp,
+        hp: baseHp
+      };
+      const enemyImageEl = document.getElementById('enemyImage');
+      if (enemyImageEl) {
+        enemyImageEl.src = randomImage;
+        enemyImageEl.style.display = 'block';
+      }
+      updateDisplay();
+      startHeroAttack();
+    }
+
+    function startHeroAttack() {
+      if (game.heroAttackInterval) clearInterval(game.heroAttackInterval);
+      
+      game.heroAttackInterval = setInterval(() => {
+        if (!currentEnemy || currentEnemy.hp <= 0) {
+          clearInterval(game.heroAttackInterval);
+          return;
+        }
+
+        const heroBonus = getHeroBonus();
+        if (heroBonus > 0) {
+          const heroDmg = Math.floor(heroBonus * (0.8 + Math.random() * 0.4));
+          currentEnemy.hp -= heroDmg;
+          if (currentEnemy.hp <= 0) killEnemy();
+          updateDisplay();
+        }
+      }, 1000);
+    }
+
+    function updateDisplay() {
+      document.getElementById('goldDisplay').textContent = game.gold;
+      document.getElementById('gemsDisplay').textContent = game.gems;
+      document.getElementById('stageDisplay').textContent = game.stage;
+      document.getElementById('levelDisplay').textContent = game.level;
+      document.getElementById('prestigeDisplay').textContent = game.prestigeLevel;
+      document.getElementById('atkLvDisplay').textContent = game.atkLevel;
+      document.getElementById('critLvDisplay').textContent = (game.critLevel * 2) + '%';
+      document.getElementById('facilityLvDisplay').textContent = (game.facilityLevel * 5) + '%';
+      document.getElementById('playerAtkDisplay').textContent = (1 + game.atkLevel * 0.1).toFixed(1) + 'x';
+      document.getElementById('weaponBonusDisplay').textContent = (getEquippedWeaponBonus() * 100).toFixed(0) + '%';
+      document.getElementById('heroBonusDisplay').textContent = (getHeroBonus() * 100).toFixed(0) + '%';
+      document.getElementById('facilityBonusDisplay').textContent = (game.facilityLevel * 5) + '%';
+
+      const equippedWeapon = game.weapons.find(w => w.id === game.equippedWeaponId);
+      document.getElementById('equippedWeaponDisplay').textContent = equippedWeapon ? equippedWeapon.weapon.name : 'なし';
+
+      document.getElementById('prestigeRewardDisplay').textContent = Math.min(5, 1 + Math.floor(game.maxStage / 10));
+
+      document.getElementById('smithyLvDisplay').textContent = game.smithyLevel;
+      document.getElementById('smithyBonusDisplay').textContent = (game.smithyLevel - 1) * 5;
+      document.getElementById('smithyCostDisplay').textContent = Math.floor(300 * Math.pow(1.15, game.smithyLevel - 1));
+      document.getElementById('libraryLvDisplay').textContent = game.libraryLevel;
+      document.getElementById('libraryBonusDisplay').textContent = (game.libraryLevel - 1) * 2;
+      document.getElementById('libraryCostDisplay').textContent = Math.floor(400 * Math.pow(1.15, game.libraryLevel - 1));
+      document.getElementById('trainingLvDisplay').textContent = game.trainingLevel;
+      document.getElementById('trainingBonusDisplay').textContent = ((game.trainingLevel - 1) * 0.5).toFixed(1);
+      document.getElementById('trainingCostDisplay').textContent = Math.floor(320 * Math.pow(1.15, game.trainingLevel - 1));
+
+      document.getElementById('totalKillsDisplay').textContent = game.stats.totalKills;
+      document.getElementById('totalDamageDisplay').textContent = game.stats.totalDamage;
+      document.getElementById('totalCritDisplay').textContent = game.stats.totalCrit;
+      document.getElementById('totalGoldDisplay').textContent = game.stats.totalGold;
+      document.getElementById('maxStageDisplay').textContent = game.maxStage;
+      document.getElementById('heroCountDisplay').textContent = Object.keys(game.gachaHeroes).length;
+
+      document.getElementById('atkCostDisplay').textContent = Math.floor(100 * Math.pow(1.1, game.atkLevel - 1));
+      document.getElementById('critCostDisplay').textContent = Math.floor(120 * Math.pow(1.12, game.critLevel));
+      document.getElementById('facilityCostDisplay').textContent = Math.floor(150 * Math.pow(1.15, game.facilityLevel));
+
+      if (currentEnemy) {
+        document.getElementById('enemyName').textContent = currentEnemy.name;
+        const enemyHpPercent = (currentEnemy.hp / currentEnemy.maxHp) * 100;
+        document.getElementById('enemyHealthBar').style.width = enemyHpPercent + '%';
+        document.getElementById('enemyHpText').textContent = Math.max(0, currentEnemy.hp) + '/' + currentEnemy.maxHp;
+      }
+
+      renderParty();
+      save();
+    }
+
+    function attackEnemy() {
+      if (!currentEnemy || currentEnemy.hp <= 0) {
+        spawnEnemy();
+        return;
+      }
+
+      const equippedWeaponBonus = getEquippedWeaponBonus();
+      const baseDmg = (1 + game.atkLevel * 0.1) * (1 + equippedWeaponBonus);
+      let damage = Math.floor(baseDmg * (0.8 + Math.random() * 0.4));
+      
+      if (Math.random() < game.critLevel * 0.02) {
+        damage = Math.floor(damage * 1.5);
+        game.stats.totalCrit++;
+      }
+
+      currentEnemy.hp -= damage;
+      game.stats.totalDamage += damage;
+
+      if (currentEnemy.hp <= 0) {
+        killEnemy();
+      }
+
+      updateDisplay();
+    }
+
+    function useSkill() {
+      if (game.skillCooldown > 0) {
+        alert('スキルはまだ使用できません (' + game.skillCooldown + '秒)');
+        return;
+      }
+
+      if (!currentEnemy || currentEnemy.hp <= 0) return;
+
+      const skillDmg = Math.floor((1 + game.atkLevel * 0.15) * 50 * (1 + getEquippedWeaponBonus()));
+      currentEnemy.hp -= skillDmg;
+      game.stats.totalDamage += skillDmg;
+
+      game.skillCooldown = 5 - Math.floor((game.trainingLevel - 1) * 0.5);
+      if (game.skillCooldown < 1) game.skillCooldown = 1;
+
+      const cooldownInterval = setInterval(() => {
+        game.skillCooldown--;
+        if (game.skillCooldown <= 0) clearInterval(cooldownInterval);
+      }, 1000);
+
+      if (currentEnemy.hp <= 0) killEnemy();
+      updateDisplay();
+    }
+
+    function killEnemy() {
+      const goldReward = Math.floor((30 + game.stage * 10) * (1 + (game.smithyLevel - 1) * 0.05));
+      const gemsReward = Math.floor(Math.random() * 3) + 1;
+      game.gold += goldReward;
+      game.gems += gemsReward;
+      game.stats.totalKills++;
+      game.stats.totalGold += goldReward;
+
+      game.stage++;
+      game.maxStage = Math.max(game.maxStage, game.stage);
+      setTimeout(() => {
+        spawnEnemy();
+      }, 1000);
+    }
+
+    function upgradeAttack() {
+      const cost = Math.floor(100 * Math.pow(1.1, game.atkLevel - 1));
+      if (game.gold < cost) return;
+      game.gold -= cost;
+      game.atkLevel++;
+      game.level++;
+      updateDisplay();
+    }
+
+    function upgradeCrit() {
+      const cost = Math.floor(120 * Math.pow(1.12, game.critLevel));
+      if (game.gold < cost) return;
+      game.gold -= cost;
+      game.critLevel++;
+      game.level++;
+      updateDisplay();
+    }
+
+    function upgradeFacility() {
+      const cost = Math.floor(150 * Math.pow(1.15, game.facilityLevel));
+      if (game.gold < cost) return;
+      game.gold -= cost;
+      game.facilityLevel++;
+      updateDisplay();
+    }
+
+    function upgradeSmith() {
+      const cost = Math.floor(300 * Math.pow(1.15, game.smithyLevel - 1));
+      if (game.gold < cost) return;
+      game.gold -= cost;
+      game.smithyLevel++;
+      updateDisplay();
+    }
+
+    function upgradeLibrary() {
+      const cost = Math.floor(400 * Math.pow(1.15, game.libraryLevel - 1));
+      if (game.gold < cost) return;
+      game.gold -= cost;
+      game.libraryLevel++;
+      updateDisplay();
+    }
+
+    function upgradeTraining() {
+      const cost = Math.floor(320 * Math.pow(1.15, game.trainingLevel - 1));
+      if (game.gold < cost) return;
+      game.gold -= cost;
+      game.trainingLevel++;
+      updateDisplay();
+    }
+
+    async function playGachaVideo(type) {
+      const videos = {
+        'weapon': 'images/A_dramatic_game_gacha_weapon_reveal_cinematic_The-1782643204614.mp4',
+        'hero': 'images/An_epic_game_gacha_character_reveal_animation_The-1782643194955.mp4',
+        'prestige': 'images/A_gorgeous_game_transcendence_evolution_cinematic-1782643212819.mp4'
+      };
+
+      const videoElement = document.getElementById('gachaVideo');
+      const container = document.getElementById('videoContainer');
+
+      videoElement.src = videos[type] || videos['weapon'];
+      container.classList.add('show');
+
+      return new Promise(resolve => {
+        const handleEnded = () => {
+          container.classList.remove('show');
+          videoElement.removeEventListener('ended', handleEnded);
+          videoElement.removeEventListener('error', handleError);
+          resolve();
+        };
+
+        const handleError = (err) => {
+          console.error('動画再生エラー:', err);
+          container.classList.remove('show');
+          videoElement.removeEventListener('ended', handleEnded);
+          videoElement.removeEventListener('error', handleError);
+          resolve();
+        };
+
+        videoElement.addEventListener('ended', handleEnded);
+        videoElement.addEventListener('error', handleError);
+
+        videoElement.play().catch(err => {
+          console.error('動画再生失敗:', err);
+          container.classList.remove('show');
+          resolve();
+        });
+      });
+    }
+
+    function rollRarity() {
+      const r = Math.random();
+      if (r < RARITIES.common.rate) return 'common';
+      if (r < RARITIES.common.rate + RARITIES.rare.rate) return 'rare';
+      if (r < RARITIES.common.rate + RARITIES.rare.rate + RARITIES.sr.rate) return 'sr';
+      return 'legend';
+    }
+
+    function rollHeroRarity() {
+      const r = Math.random();
+      if (r < 0.70) return 'rare';
+      if (r < 0.95) return 'sr';
+      return 'legend';
+    }
+
+    async function gachaWeapon(count) {
+      const costs = { 1: 10, 3: 28, 10: 90 };
+      if (game.gems < costs[count]) {
+        alert('ジェムが不足しています');
+        return;
+      }
+      game.gems -= costs[count];
+      updateDisplay();
+      await playGachaVideo('weapon');
+
+      const results = [];
+      for (let i = 0; i < count; i++) {
+        const rarity = rollRarity();
+        const weaponTypes = WEAPON_TYPES.filter(w => w.rarity === rarity);
+        const weapon = weaponTypes[Math.floor(Math.random() * weaponTypes.length)];
+        const weaponItem = { id: 'weapon_' + Date.now() + '_' + i, rarity, weapon };
+        game.weapons.push(weaponItem);
+        results.push({ rarity, weapon });
+      }
+
+      showGachaPopup('武器ガチャ結果', results, 'weapon');
+      updateDisplay();
+    }
+
+    async function gachaHero(count) {
+      const costs = { 1: 15, 3: 40, 10: 130 };
+      if (game.gems < costs[count]) {
+        alert('ジェムが不足しています');
+        return;
+      }
+      game.gems -= costs[count];
+      updateDisplay();
+      await playGachaVideo('hero');
+
+      const results = [];
+      for (let i = 0; i < count; i++) {
+        const rarity = rollHeroRarity();
+        const heroList = HEROES.filter(h => h.rarity === rarity || rarity === 'legend');
+        const hero = heroList[Math.floor(Math.random() * heroList.length)];
+        game.gachaHeroes[hero.id] = (game.gachaHeroes[hero.id] || 0) + 1;
+        results.push(hero);
+      }
+
+      showGachaPopup('仲間ガチャ結果', results, 'hero');
+      updateDisplay();
+    }
+
+    function showGachaPopup(title, results, type) {
+      const popup = document.getElementById('gachaPopup');
+      const titleEl = document.getElementById('gachaPopupTitle');
+      const contentEl = document.getElementById('gachaPopupContent');
+
+      titleEl.textContent = title;
+
+      let html = '<div class="gacha-items">';
+
+      if (type === 'weapon') {
+        results.forEach(result => {
+          html += `
+            <div class="gacha-item">
+              <div class="gacha-item-rarity">${result.weapon.emoji}</div>
+              <div class="gacha-item-name">${result.weapon.name}</div>
+              <div class="gacha-item-type rarity-${result.rarity}">${RARITIES[result.rarity].symbol} ${RARITIES[result.rarity].name}</div>
+              <div class="gacha-item-effect">${result.weapon.effect}</div>
+            </div>
+          `;
+        });
+      } else if (type === 'hero') {
+        results.forEach(hero => {
+          html += `
+            <div class="gacha-hero-card">
+              <img src="${HERO_IMAGES[hero.id] || 'images/default.png'}" alt="${hero.name}" class="gacha-hero-img" onerror="this.style.display='none'">
+              <div class="gacha-hero-name">${hero.name}</div>
+              <div class="gacha-hero-rarity rarity-${hero.rarity}">${RARITIES[hero.rarity].symbol} ${RARITIES[hero.rarity].name}</div>
+              <div class="gacha-hero-effect">${hero.effect}</div>
+              <div class="gacha-hero-bonus">攻撃力ボーナス: +${(hero.atkBonus * 100).toFixed(0)}%</div>
+            </div>
+          `;
+        });
+      }
+
+      html += '</div>';
+      contentEl.innerHTML = html;
+      popup.classList.add('active');
+    }
+
+    function closeGachaPopup() {
+      document.getElementById('gachaPopup').classList.remove('active');
+    }
+
+    function openAdModal() {
+      document.getElementById('adModal').classList.add('active');
+      
+      let countdown = 3;
+      document.getElementById('adCountdownNumber').textContent = countdown;
+      const claimBtn = document.getElementById('claimAdBtn');
+      claimBtn.disabled = true;
+      claimBtn.style.opacity = '0.5';
+
+      if (adCountdownInterval) clearInterval(adCountdownInterval);
+      adCountdownInterval = setInterval(() => {
+        countdown--;
+        document.getElementById('adCountdownNumber').textContent = Math.max(0, countdown);
+        if (countdown <= 0) {
+          clearInterval(adCountdownInterval);
+          claimBtn.disabled = false;
+          claimBtn.style.opacity = '1';
+          claimBtn.textContent = '✨ 報酬を受け取る';
+        }
+      }, 1000);
+    }
+
+    function closeAdModal() {
+      document.getElementById('adModal').classList.remove('active');
+      if (adCountdownInterval) clearInterval(adCountdownInterval);
+    }
+
+    function claimAdReward() {
+      game.gems += 5;
+      closeAdModal();
+      updateDisplay();
+      alert('✨ +5💎 獲得しました！');
+    }
+
+    async function prestige() {
+      if (!confirm('転生しますか？')) return;
+      
+      await playGachaVideo('prestige');
+      
+      // 転生時はガチャキャラを保持、武器と基本ステータスのみリセット
+      game.prestigeLevel++;
+      game.stage = 1;
+      game.level = 1;
+      game.gold = 100;
+      game.atkLevel = 1;
+      game.critLevel = 0;
+      game.facilityLevel = 0;
+      game.weapons = [];
+      game.equippedWeaponId = null;
+      // gachaHeroes は保持!
+      
+      const weaponCount = Math.min(5, 1 + Math.floor(game.maxStage / 10));
+      const results = [];
+      for (let i = 0; i < weaponCount; i++) {
+        const rarity = rollRarity();
+        const weaponTypes = WEAPON_TYPES.filter(w => w.rarity === rarity);
+        const weapon = weaponTypes[Math.floor(Math.random() * weaponTypes.length)];
+        const weaponItem = { id: 'weapon_' + Date.now() + '_' + i, rarity, weapon };
+        game.weapons.push(weaponItem);
+        results.push({ rarity, weapon });
+      }
+
+      showGachaPopup('✨ 転生報酬', results, 'weapon');
+      spawnEnemy();
+      updateDisplay();
+    }
+
+    function getEquippedWeaponBonus() {
+      if (!game.equippedWeaponId) return 0;
+      const weapon = game.weapons.find(w => w.id === game.equippedWeaponId);
+      if (!weapon) return 0;
+      return RARITIES[weapon.rarity]?.baseBonus || 0;
+    }
+
+    function getHeroBonus() {
+      const heroes = Object.entries(game.gachaHeroes);
+      if (heroes.length === 0) return 0;
+      return heroes.reduce((sum, [id]) => {
+        const hero = HEROES.find(h => h.id === id);
+        if (!hero) return sum;
+        return sum + hero.atkBonus;
+      }, 0);
+    }
+
+    function renderParty() {
+      let html = '';
+      HEROES.forEach(hero => {
+        if (game.gachaHeroes[hero.id]) {
+          const level = game.gachaHeroes[hero.id];
+          html += `
+            <div class="party-member">
+              <img src="${HERO_IMAGES[hero.id] || 'images/default.png'}" alt="${hero.name}" class="party-img" onerror="this.style.display='none'">
+              <div class="member-name">${hero.name}</div>
+              <div class="member-level">Lv${level}</div>
+              <div class="member-effect">${hero.effect}</div>
+            </div>
+          `;
+        }
+      });
+      document.getElementById('partyDisplay').innerHTML = html || '<div style="grid-column: 1/-1; text-align: center; padding: 20px; color: var(--text-secondary);">ヒーローをガチャで獲得してください</div>';
+      document.getElementById('gachaHeroDisplay').innerHTML = html || '<div style="grid-column: 1/-1; text-align: center; padding: 20px; color: var(--text-secondary);">ヒーローをガチャで獲得してください</div>';
+    }
+
+    function switchTab(idx) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab-content')[idx].classList.add('active');
+      document.querySelectorAll('.tab-btn')[idx].classList.add('active');
+    }
+
+    function openMenu(type) {
+      document.getElementById('menuModal').classList.add('active');
+      const title = document.getElementById('menuTitle');
+      const body = document.getElementById('menuBody');
+
+      if (type === 'weapon') {
+        title.textContent = '武器装備';
+        if (game.weapons.length === 0) {
+          body.innerHTML = '<div class="modal-item">武器がありません</div>';
+        } else {
+          body.innerHTML = game.weapons.map((w, i) => {
+            const isEquipped = w.id === game.equippedWeaponId;
+            return `
+              <div class="modal-item ${isEquipped ? 'equipped' : ''}" onclick="equipWeapon('${w.id}')">
+                <span class="rarity-${w.rarity}">${RARITIES[w.rarity].symbol} ${RARITIES[w.rarity].name}</span> - ${w.weapon.emoji} ${w.weapon.name}
+                <br><span style="font-size: 10px; color: var(--text-secondary);">効果: ${w.weapon.effect} | 火力: ${w.weapon.power}倍</span>
+                ${isEquipped ? '<div class="equipped-indicator">装備中</div>' : ''}
+              </div>
+            `;
+          }).join('');
+        }
+      }
+    }
+
+    function equipWeapon(weaponId) {
+      game.equippedWeaponId = weaponId;
+      openMenu('weapon');
+      updateDisplay();
+    }
+
+    function closeMenu() {
+      document.getElementById('menuModal').classList.remove('active');
+    }
+
+    function save() {
+      localStorage.setItem('dungeonRPGGame', JSON.stringify(game));
+    }
+
+    function load() {
+      const data = localStorage.getItem('dungeonRPGGame');
+      if (data) Object.assign(game, JSON.parse(data));
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      load();
+      updateDisplay();
+      spawnEnemy();
+    });
+  </script>
+</body>
+</html>
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      padding-bottom: 200px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    h1 {
+      font-size: 36px;
+      background: linear-gradient(135deg, var(--gold-color), var(--gem-color));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 15px;
+    }
+
+    .stats-header {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 10px 20px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 14px;
+    }
+
+    .stat-box strong {
+      color: var(--gold-color);
+    }
+
+    .tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 10px;
+      border-radius: 15px;
+      overflow-x: auto;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      flex: 1;
+      min-width: 90px;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--text-primary);
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+      box-shadow: 0 8px 20px rgba(59, 130, 246, 0.3);
+    }
+
+    .tab-content {
+      display: none;
+    }
+
+    .tab-content.active {
+      display: block;
+      animation: fadeIn 0.3s;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .panel {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 20px;
+      border-radius: 15px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin-bottom: 20px;
+    }
+
     /* バトル画面 */
     .battle-section {
       display: grid;
